@@ -2,7 +2,9 @@
 
 [![Python tests](https://github.com/BRAHMAREDDY-MADDIREDDY/migration-parity-validator/workflows/Python%20tests/badge.svg?branch=main&event=push)](https://github.com/BRAHMAREDDY-MADDIREDDY/migration-parity-validator/actions/workflows/tests.yml)
 
-**An AI-assisted, reproducible portfolio prototype** for validating a source-to-target warehouse migration before cutover. It uses Python and in-memory SQLite, not a live cloud warehouse. All included orders, markets, and amounts are invented fixtures. There is no employer data, affiliation, or production performance claim.
+**A reproducible data engineering portfolio prototype** for validating a source-to-target warehouse migration before cutover. It uses Python and in-memory SQLite, not a live cloud warehouse. All included orders, markets, and amounts are invented fixtures. There is no employer data, affiliation, or production performance claim.
+
+**Provenance:** This learning prototype was implemented with AI assistance for Brahma Reddy Maddireddy's portfolio and practice. It is not a claim of independent implementation or professional deployment.
 
 ## What it solves
 
